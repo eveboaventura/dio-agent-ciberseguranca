@@ -135,6 +135,64 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 
 ---
 
+---
+
+## 📸 Evidências da execução do projeto
+
+### 1. Solicitação de análise ao agente
+
+Solicitação inicial para que o Hermes reconheça as instruções e habilidades disponíveis no projeto.
+
+![Solicitação ao agente](images/01-solicitacao-agente.png)
+
+### 2. Reconhecimento da skill
+
+Identificação da habilidade personalizada de análise de vulnerabilidades e da persona especializada em cibersegurança.
+
+![Reconhecimento da skill](images/02-reconhecimento-skill.png)
+
+### 3. Levantamento de contexto
+
+Simulação de um cenário envolvendo um servidor Ubuntu de laboratório exposto à internet. O agente solicita informações adicionais antes de avaliar os riscos.
+
+![Análise de contexto](images/03-analise-contexto.png)
+
+### 4. Análise de segurança da aplicação (AppSec)
+
+Avaliação defensiva do código Python, considerando consultas SQL parametrizadas, impacto, probabilidade, severidade e referências ao MITRE ATT&CK e CWE-89.
+
+![Análise AppSec](images/04b-analise-appsec.png)
+
+### 5. Execução dos testes unitários
+
+Validação do comportamento da consulta parametrizada utilizando Python e SQLite.
+
+| Teste | Resultado |
+|---|---|
+| Entrada com apóstrofo | ✅ Aprovado |
+| Registro inexistente | ✅ Aprovado |
+| Separação dos parâmetros SQL | ✅ Aprovado |
+| Entrada vazia | ✅ Aprovado |
+
+**Resultado final: 4 de 4 testes aprovados.**
+
+![Testes unitários](images/05-testes-unitarios.png.png)
+
+---
+
+## 🎓 Principais aprendizados
+
+Durante o desenvolvimento deste projeto, aprofundei meus conhecimentos em:
+
+- Personalização de agentes de inteligência artificial.
+- Segurança de aplicações (AppSec).
+- Prevenção de SQL Injection.
+- Avaliação de riscos e vulnerabilidades.
+- Consultas parametrizadas com SQLite.
+- Testes unitários em Python.
+- Documentação técnica e versionamento com Git e GitHub.
+- Utilização do Hermes Agent no VS Code.
+
 ## 💬 Sobre este projeto
 
 O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
