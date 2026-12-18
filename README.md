@@ -1,5 +1,55 @@
 # 🤖 DIO Agent
+## 🛡️ Especialização em Cibersegurança e AppSec
 
+Projeto desenvolvido como parte de um desafio da DIO, com o objetivo de transformar o DIO Agent em um mentor especializado em segurança da informação e análise defensiva de vulnerabilidades.
+
+## 🎯 Minha contribuição
+
+Personalizei o agente para compreender o contexto de segurança antes de apresentar recomendações, avaliar riscos e orientar a correção de vulnerabilidades.
+
+### Arquivos criados e personalizados
+
+- `skills/vulnerability-analysis/SKILL.md` — roteiro de análise defensiva.
+- `skills/vulnerability-analysis/README.md` — documentação da habilidade.
+- `agent/knowledge/security-basics.md` — conhecimentos de cibersegurança.
+- `agent/persona.md` — personalização do comportamento do agente.
+- `AGENTS.md` — integração da nova habilidade.
+- `app.py` — laboratório de consultas SQL parametrizadas.
+- `test_app.py` — testes automatizados.
+
+## 💡 Melhoria implementada
+
+Desenvolvi uma matriz didática de classificação de riscos baseada na fórmula:
+
+**Risco = Impacto × Probabilidade**
+
+Essa abordagem permite organizar e comparar cenários de segurança de maneira estruturada.
+
+## 🚀 Como executar minha versão
+
+Com Git e Hermes Agent instalados, execute:
+
+```bash
+git clone https://github.com/eveboaventura/dio-agent-ciberseguranca.git
+cd dio-agent-ciberseguranca
+hermes
+```
+
+### Executar os testes unitários
+
+Em um terminal na pasta do projeto, com Python instalado, execute:
+
+```bash
+python -m unittest -v test_app
+```
+
+## 👩‍💻 Autora da especialização
+
+Eve Boaventura
+
+Projeto desenvolvido para fins educacionais, utilizando ambientes autorizados e dados fictícios.
+
+---
 > Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me).
 
 O **DIO Agent** é um agente de IA que acompanha você na sua jornada de estudos. Ele conhece as experiências da DIO (Bootcamps, Formações, Cursos, Desafios e muito mais) e ajuda você a estudar, praticar e planejar a sua carreira.
@@ -36,10 +86,10 @@ Recomendamos o **Google Antigravity**, que tem limites de uso generosos para que
 
 Baixe este repositório do jeito mais simples para você:
 
-- **Com Git:** no terminal, rode `git clone https://github.com/digitalinnovationone/dio-agent.git`
+- **Com Git:** no terminal, rode `git clone https://github.com/eveboaventura/dio-agent-ciberseguranca.git`
 - **Sem Git:** no topo desta página, clique no botão verde **Code**, depois em **Download ZIP**, e extraia a pasta.
 
-Depois, abra no harness a pasta do projeto, a que tem o arquivo `AGENTS.md` (pelo Git, ela se chama `dio-agent`; pelo .zip, `dio-agent-main`). O harness lê esse arquivo sozinho, e o agente já sabe quem é: o seu mentor de estudos da DIO.
+Depois, abra no harness a pasta do projeto, a que tem o arquivo `AGENTS.md` (pelo Git, ela se chama `dio-agent-ciberseguranca`; pelo .zip, `dio-agent-ciberseguranca-main`). O harness lê esse arquivo sozinho, e o agente já sabe quem é: o seu mentor de estudos da DIO.
 
 ### 3️⃣ Converse
 
